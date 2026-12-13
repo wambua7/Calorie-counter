@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calorie Counter</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <nav>
+      <div>
+        <h1>Calorie <span>Counter</span></h1>
+      </div>
+      <div>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="">Features</a></li>
+          <li><a href="">Login</a></li>
+          <li><a href="">Get Started</a></li>
+        </ul>
+      </div>
+    </nav>
+    <main>
+        <h2>Provide Details To Keep Track</h2>
+        <form action="">
+            <label for="image">Upload image</label>
+            <input id="imageInput" type="file" accept="image/png, image/jpeg, image/webp">
+            <br>
+            <label for="foodName">Enter your food</label>
+            <input type="text" placeholder="fish" required>
+            <br>
+            <label for="description">Provide a brief description</label>
+            <br>
+            <textarea name="description" id=""></textarea>
+            <br>
+            <label for="count">Provide Calories Count</label>
+            <input type="number" name="count" id="count" placeholder="200 kcal" min="1" required>
+            <br>
+            <div>
+                <button type="button">Upload</button>
+            </div>
+        </form>
+    </main>
+    <div>
+        <p>Viewing Your added food items</p>
+        <ul></ul>
+        <button type="button">Reset</button>
+    </div>
+
+    <section>
+            <p>Ready to track your fitness journey?</p>
+            <p>Join Calorie Counter and get to monitor your calorie intake</p>
+            <a href="">Get Started</a>
+    </section>
+    <footer>
+        <p>Calorie Counter</p>
+        <p>&copy;2026 All rights reserved</p>
+    </footer>
+
+    <script src="script.js" type="text/javascript"></script>
+  </body>
+</html>
