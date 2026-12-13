@@ -13,7 +13,7 @@
       </div>
       <div class="flex gap-4">
 
-          <a href="#" class="cursor-pointer hover:bg-gray-200 rounded-lg p-2">Home</a>
+          <a href="index.html" class="cursor-pointer hover:bg-gray-200 rounded-lg p-2">Home</a>
           <a href="#" class="cursor-pointer hover:bg-gray-200 rounded-lg p-2">About</a>
           <a href="features.html" class="cursor-pointer hover:bg-gray-200 rounded-lg p-2">Features</a>
           <a href="login.html" class="cursor-pointer hover:bg-blue-600  hover:text-white font-semibold  rounded-lg p-2 text-blue-600">Login</a>
@@ -23,7 +23,7 @@
     <main class="min-h-screen flex items-center justify-center">
         <div class="border rounded-lg p-5 bg-white">
           <h2 class="text-2xl text-slate-800 mb-3 font-semibold">Provide Details To Keep Track</h2>
-        <form action="" class="text-lg font-light">
+        <form action="" class="text-lg font-light max-w-md">
             <label for="image">Upload image of your food</label>
             <br>
             <input id="imageInput" type="file" accept="image/png, image/jpeg, image/webp" class="w-full border rounded-lg p-2 text-sm my-3">
@@ -47,22 +47,22 @@
         </form>
         </div>
     </main>
-    <div>
-        <p>Viewing Your added food items</p>
+    <div class="flex flex-col items-center p-5">
+        <p class="text-xl m-3">Viewing Your added food items</p>
         <ul></ul>
-        <button type="button">Reset</button>
+        <p class="text-xl mb-2">Total calories</p>
+        <button type="button"  class="rounded-lg bg-gray-800 text-white p-4 cursor-pointer hover:bg-gray-600">Reset</button>
     </div>
 
-    <section>
-            <p>Ready to track your fitness journey?</p>
-            <p>Join Calorie Counter and get to monitor your calorie intake</p>
-            <a href="">Get Started</a>
-    </section>
-    <footer>
+<section class="flex flex-col items-center justify-center bg-blue-800 text-white rounded-lg border py-12 m-3">
+            <p class="text-lg m-3">Ready to track your fitness journey?</p>
+            <p class="text-lg m-3">Join Calorie Counter and get to monitor your calorie intake</p>
+            <a href="signup.html" class="bg-white text-black p-2 mt-3 rounded-lg hover:bg-black hover:text-white">Get Started</a>
+</section>
+<footer class="flex flex-col items-center justify-center bg-gray-700 text-white rounded-lg border py-12 ">
         <p>Calorie Counter</p>
         <p>&copy;2026 All rights reserved</p>
-    </footer>
-
+</footer>
     <script src="script.js" type="text/javascript"></script>
   </body>
 </html>
