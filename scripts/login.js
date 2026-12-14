@@ -16,7 +16,7 @@ function checkInput () {
     if (username === "")
         alert ("Enter a username")
         if (password.length < 8){
-            alert("The password entered should be 5 characters or more")
+            alert("The password entered should be 8 characters or more")
         }
     else {
         console.log(`Welcome back ${username}`);
