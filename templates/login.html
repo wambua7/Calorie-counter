@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
+    <script src="/scripts/login.js" defer></script>
 </head>
 <body class="flex items-center justify-center min-h-screen bg-[#f1f4f3]">
     <div class="border-gray-200 border-2 p-6 rounded-lg bg-white w-full max-w-md">
         <h2 class="text-center text-3xl font-bold mb-3">Calorie <span class="text-blue-600">Counter</span></h2>
         <h3 class="text-xl text-gray-700 font-bold my-3 ">Welcome Back!</h3>
         <p class="text-md text-slate-600 my-3">Login to access your dashboard</p>
-        <form method="submit" class="text-lg" id="login-form" action="features.html">          
+        <form method="submit" class="text-lg" id="login-form">          
             <label for="email">Enter username</label>
             <br>
             <input type="text" name="username" id="login-username" class="w-full mb-3 border rounded-lg p-2 text-sm">
@@ -31,6 +31,5 @@
         </form>
         <p class=" text-slate-700 mt-3">Don't have an account? <a href="signup.html" class="text-red-600 text-lg cursor-pointer">Sign up</a></p>
     </div>   
-    <script src="script.js" type="text/javascript"></script>
 </body>
 </html>
