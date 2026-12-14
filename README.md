@@ -7,7 +7,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
-**Live demo:** 
+**Live demo:** https://caloriescounter-eight.vercel.app/
 
 ## Table of Contents
 
