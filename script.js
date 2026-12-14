@@ -142,8 +142,6 @@ listEl.addEventListener("change", function (event) {
   }
 });
 
-
-
 resetBtn.addEventListener("click", resetItems);
 
 
