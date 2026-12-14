@@ -20,8 +20,6 @@ loginForm.addEventListener("submit", (e) => {
     checkInput();
 })
 
-
-
 function checkInput () {
     const password = loginPasscode.value.trim();
     const username = loginUsername.value.trim();
