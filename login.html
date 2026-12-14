@@ -12,21 +12,21 @@
         <h2 class="text-center text-3xl font-bold mb-3">Calorie <span class="text-blue-600">Counter</span></h2>
         <h3 class="text-xl text-gray-700 font-bold my-3 ">Welcome Back!</h3>
         <p class="text-md text-slate-600 my-3">Login to access your dashboard</p>
-        <form method="submit" class="text-lg" id="login-form">          
+        <form method="submit" class="text-lg" id="login-form" action="features.html">          
             <label for="email">Enter username</label>
             <br>
             <input type="text" name="username" id="login-username" class="w-full mb-3 border rounded-lg p-2 text-sm">
             <br>
             <label for="email">Enter your email</label>
             <br>
-            <input type="email" name="email"  placeholder="@example.com" class="w-full mb-3 border rounded-lg p-2 text-sm">
+            <input type="email" name="email" required placeholder="@example.com" class="w-full mb-3 border rounded-lg p-2 text-sm">
             <br>
             <label for="password">Enter password</label>
             <br>
-            <input type="password"  id="login-passcode"  placeholder="Enter password" class="w-full mb-3 border rounded-lg p-2 text-sm">
+            <input type="password"  id="login-passcode" required placeholder="Enter password" class="w-full mb-3 border rounded-lg p-2 text-sm">
             <br>
             <div class="flex justify-center p-3">
-                <button type="button" id="login-Btn" class="rounded-lg bg-gray-800 text-white p-3 w-1/2 cursor-pointer hover:bg-gray-600">Login</button>
+                <button type="submit" id="login-Btn" class="rounded-lg bg-gray-800 text-white p-3 w-1/2 cursor-pointer hover:bg-gray-600">Login</button>
             </div>
         </form>
         <p class=" text-slate-700 mt-3">Don't have an account? <a href="signup.html" class="text-red-600 text-lg cursor-pointer">Sign up</a></p>
